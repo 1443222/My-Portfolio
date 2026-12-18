@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,139 +7,524 @@
   <meta name="theme-color" content="#0b1020">
   <meta name="description" content="Personal portfolio of Arumugan Suvethan, BICT (Hons) undergraduate at the University of Vavuniya.">
   <title>Arumugan Suvethan | Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- Snow Animation -->
   <script>
-const snowContainer = document.createElement("div");
+    const snowContainer = document.createElement("div");
 
-for (let i = 0; i < 45; i++) {
-    const snow = document.createElement("span");
-    snow.className = "snowflake";
-    snow.innerHTML = "❄";
+    for (let i = 0; i < 45; i++) {
+      const snow = document.createElement("span");
+      snow.className = "snowflake";
+      snow.innerHTML = "❄";
 
-    snow.style.left = Math.random() * 100 + "vw";
-    snow.style.fontSize = (Math.random() * 12 + 8) + "px";
-    snow.style.animationDuration = (Math.random() * 8 + 5) + "s";
-    snow.style.animationDelay = Math.random() * 8 + "s";
+      snow.style.left = Math.random() * 100 + "vw";
+      snow.style.fontSize = (Math.random() * 12 + 8) + "px";
+      snow.style.animationDuration = (Math.random() * 8 + 5) + "s";
+      snow.style.animationDelay = Math.random() * 8 + "s";
 
-    snowContainer.appendChild(snow);
-}
+      snowContainer.appendChild(snow);
+    }
 
-document.body.appendChild(snowContainer);
-</script>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+    document.body.appendChild(snowContainer);
+  </script>
+
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <!-- Navigation -->
   <header class="site-header">
-    <a class="logo" href="#home" aria-label="Go to home">AS<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <a class="logo" href="#home" aria-label="Go to home">
+      AS<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
     <nav id="nav">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
-      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a class="nav-contact" href="#contact">
+        Let's talk <span>↗</span>
+      </a>
     </nav>
+
   </header>
 
   <main>
+
+    <!-- HOME SECTION -->
     <section class="hero section" id="home">
+
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          OPEN TO LEARNING & OPPORTUNITIES
+        </div>
+
         <p class="hello">Hello, I'm</p>
+
         <h1>Arumugan Suvethan<span>.</span></h1>
-        <h2>BICT (Hons) Student <span class="muted">|</span> Aspiring Technology Professional</h2>
-        <p class="hero-text">I'm an undergraduate at the University of Vavuniya, pursuing a Bachelor of Information and Communication Technology (Honours). I'm developing my skills in programming, web technologies and digital design through my studies and continued practice.</p>
+
+        <h2>
+          BICT (Hons) Student
+          <span class="muted">|</span>
+          Aspiring Technology Professional
+        </h2>
+
+        <p class="hero-text">
+          I'm an undergraduate at the University of Vavuniya,
+          pursuing a Bachelor of Information and Communication
+          Technology (Honours). I'm developing my skills in
+          programming, web technologies and digital design
+          through my studies and continued practice.
+        </p>
+
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button secondary" href="#contact">Contact me</a>
+          <a class="button primary" href="#projects">
+            Explore my work <span>↘</span>
+          </a>
+
+          <a class="button secondary" href="#contact">
+            Contact me
+          </a>
         </div>
-        <div class="hero-meta"><span>📍 Sri Lanka</span><span class="meta-line"></span><span>University undergraduate</span></div>
+
+        <div class="hero-meta">
+          <span>📍 Sri Lanka</span>
+          <span class="meta-line"></span>
+          <span>University undergraduate</span>
+        </div>
+
       </div>
+
       <div class="hero-art reveal">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
         <div class="profile-card">
-          <div class="card-top"><span>PERSONAL PROFILE</span><span class="three-dots">•••</span></div>
-          <div class="avatar-placeholder avatar-photo"><img src="assets/profile.png" alt="Portrait of Arumugan Suvethan"></div>
-          <h3>Arumugan Suvethan</h3><p>Curious mind. Creative builder.</p>
+
+          <div class="card-top">
+            <span>PERSONAL PROFILE</span>
+            <span class="three-dots">•••</span>
+          </div>
+
+          <div class="avatar-placeholder avatar-photo">
+            <img src="assets/profile.png"
+              alt="Portrait of Arumugan Suvethan">
+          </div>
+
+          <h3>Arumugan Suvethan</h3>
+          <p>Curious mind. Creative builder.</p>
+
           <div class="card-divider"></div>
-          <div class="mini-stats"><div><strong>08</strong><small>Tech skills</small></div><div><strong>∞</strong><small>Learning</small></div><div><strong>02</strong><small>People skills</small></div></div>
-          <div class="floating-chip chip-code">&lt;/&gt; Code</div><div class="floating-chip chip-idea">✧ Ideas</div>
+
+          <div class="mini-stats">
+            <div>
+              <strong>08</strong>
+              <small>Tech skills</small>
+            </div>
+
+            <div>
+              <strong>∞</strong>
+              <small>Learning</small>
+            </div>
+
+            <div>
+              <strong>02</strong>
+              <small>People skills</small>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-code">&lt;/&gt; Code</div>
+          <div class="floating-chip chip-idea">✧ Ideas</div>
+
         </div>
       </div>
-      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+
+      <a class="scroll-hint" href="#about">
+        SCROLL TO EXPLORE <span>↓</span>
+      </a>
+
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="section content-section" id="about">
+
       <div class="section-label">01 / ABOUT ME</div>
-      <div class="section-heading"><h2>A little about <span>me.</span></h2><p>Always curious. Always improving.</p></div>
+
+      <div class="section-heading">
+        <h2>A little about <span>me.</span></h2>
+        <p>Always curious. Always improving.</p>
+      </div>
+
       <div class="about-grid">
-        <div class="about-lead"><span class="quote-mark">“</span><p>I believe every great developer starts with curiosity and a willingness to keep learning.</p></div>
+
+        <div class="about-lead">
+          <span class="quote-mark">“</span>
+          <p>
+            I believe every great developer starts with
+            curiosity and a willingness to keep learning.
+          </p>
+        </div>
+
         <div class="about-copy">
-          <p>I'm Arumugan Suvethan, a BICT (Hons) undergraduate at the University of Vavuniya. I enjoy exploring programming languages, web development and interface design.</p>
-          <p>This portfolio is a snapshot of my learning journey. I'll update it as I complete academic work, personal experiments and new projects.</p>
-          <div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Creative thinking</span></div>
+
+          <p>
+            I'm Arumugan Suvethan, a BICT (Hons) undergraduate
+            at the University of Vavuniya. I enjoy exploring
+            programming languages, web development and
+            interface design.
+          </p>
+
+          <p>
+            This portfolio is a snapshot of my learning journey.
+            I'll update it as I complete academic work,
+            personal experiments and new projects.
+          </p>
+
+          <div class="about-tags">
+            <span>Problem solving</span>
+            <span>Continuous learning</span>
+            <span>Creative thinking</span>
+          </div>
+
         </div>
       </div>
+
     </section>
 
+    <!-- SKILLS SECTION -->
     <section class="section content-section" id="skills">
+
       <div class="section-label">02 / SKILLS</div>
-      <div class="section-heading"><h2>Tools I'm <span>exploring.</span></h2><p>Technical knowledge and people skills.</p></div>
+
+      <div class="section-heading">
+        <h2>Tools I'm <span>exploring.</span></h2>
+        <p>Technical knowledge and people skills.</p>
+      </div>
+
       <div class="skills-grid">
-        <article class="skill-card"><div class="skill-icon">⌁</div><h3>HTML</h3><p>Web page structure</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Web styling and layouts</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">C</div><h3>C</h3><p>Programming</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">C+</div><h3>C++</h3><p>Programming</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">C#</div><h3>C#</h3><p>Programming</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">Ja</div><h3>Java</h3><p>Programming</p><span class="skill-level">TECHNICAL SKILL</span></article>
-        <article class="skill-card"><div class="skill-icon">Fg</div><h3>Figma</h3><p>Interface and visual design</p><span class="skill-level">DESIGN TOOL</span></article>
-      </div>
-      <p class="small-note">Skill levels are not displayed because proficiency levels have not been provided.</p>
-      <div class="about-tags"><span>Teamwork</span><span>Communication</span></div>
-    </section>
 
-    <section class="section content-section" id="projects">
-      <div class="section-label">03 / SELECTED WORK</div>
-      <div class="section-heading"><h2>Projects & <span>experiments.</span></h2><p>Small steps lead to big things.</p></div>
-      <div class="projects-grid">
-        <article class="project-card project-featured">
-          <div class="project-visual visual-one"><span class="visual-code">&lt;build /&gt;</span><div class="visual-window"><i></i><i></i><i></i><b>PROJECT SPACE</b><span>01</span></div></div>
-          <div class="project-info"><div><span class="project-type">COMING SOON</span><h3>New projects on the way</h3></div><span class="project-arrow">✦</span><p>I'm currently building my knowledge through my university studies. Project details, screenshots and links will be added here when I have work ready to share.</p><div class="project-tags"><span>Learning</span><span>Building</span><span>Creating</span></div></div>
+        <article class="skill-card">
+          <div class="skill-icon">⌁</div>
+          <h3>HTML</h3>
+          <p>Web page structure</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
         </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">✳</div>
+          <h3>CSS</h3>
+          <p>Web styling and layouts</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Py</div>
+          <h3>Python</h3>
+          <p>Programming</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">C</div>
+          <h3>C</h3>
+          <p>Programming</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">C+</div>
+          <h3>C++</h3>
+          <p>Programming</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">C#</div>
+          <h3>C#</h3>
+          <p>Programming</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Ja</div>
+          <h3>Java</h3>
+          <p>Programming</p>
+          <span class="skill-level">TECHNICAL SKILL</span>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">Fg</div>
+          <h3>Figma</h3>
+          <p>Interface and visual design</p>
+          <span class="skill-level">DESIGN TOOL</span>
+        </article>
+
       </div>
+
+      <p class="small-note">
+        Skill levels are not displayed because proficiency
+        levels have not been provided.
+      </p>
+
+      <div class="about-tags">
+        <span>Teamwork</span>
+        <span>Communication</span>
+      </div>
+
     </section>
 
+    <!-- PROJECTS SECTION -->
+    <section class="section content-section" id="projects">
+
+      <div class="section-label">03 / SELECTED WORK</div>
+
+      <div class="section-heading">
+        <h2>Projects & <span>experiments.</span></h2>
+        <p>Things I've designed, developed and learned.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card project-featured">
+
+          <div class="project-visual visual-one">
+            <span class="visual-code">&lt;C# /&gt;</span>
+
+            <div class="visual-window">
+              <i></i>
+              <i></i>
+              <i></i>
+              <b>STUDENT MANAGEMENT</b>
+              <span>01</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">INDIVIDUAL PROJECT</span>
+              <h3>Student Management System</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+            <p>
+              An individual desktop application developed using
+              C# Windows Forms and SQL Server. The application
+              uses form-based data entry and displays stored
+              records in a DataGridView.
+            </p>
+
+            <div class="project-tags">
+              <span>C#</span>
+              <span>Windows Forms</span>
+              <span>SQL Server</span>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+
+          <div class="project-visual visual-one">
+            <span class="visual-code">&lt;AI POS /&gt;</span>
+
+            <div class="visual-window">
+              <i></i>
+              <i></i>
+              <i></i>
+              <b>VOICE FIRST POS</b>
+              <span>02</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">HACKATHON GROUP PROJECT</span>
+              <h3>Tamil Voice-First AI POS</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+            <p>
+              A collaborative hackathon project developed by
+              team Kryptonians_404, focused on a Tamil
+              voice-first point-of-sale and inventory system.
+              My role in the team was Frontend Developer.
+            </p>
+
+            <div class="project-tags">
+              <span>Frontend Development</span>
+              <span>Teamwork</span>
+              <span>AI POS</span>
+            </div>
+
+            <a href="https://github.com/AccroNex/Kryptonians_404"
+               target="_blank"
+               rel="noopener noreferrer">
+              View GitHub Project ↗
+            </a>
+
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+
+          <div class="project-visual visual-one">
+            <span class="visual-code">&lt;Web Cart /&gt;</span>
+
+            <div class="visual-window">
+              <i></i>
+              <i></i>
+              <i></i>
+              <b>SHOPPING CART</b>
+              <span>03</span>
+            </div>
+          </div>
+
+          <div class="project-info">
+
+            <div>
+              <span class="project-type">FRONTEND PROJECT</span>
+              <h3>Front-End Web Shopping Cart</h3>
+            </div>
+
+            <span class="project-arrow">↗</span>
+
+            <p>
+              A frontend shopping cart website developed using
+              HTML, CSS and JavaScript. It includes product
+              listings, add-to-cart functionality, quantity
+              updates and total-price calculation.
+            </p>
+
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- EDUCATION SECTION -->
     <section class="section content-section" id="education">
+
       <div class="section-label">04 / EDUCATION</div>
-      <div class="section-heading"><h2>My learning <span>journey.</span></h2><p>Current academic studies.</p></div>
-      <div class="timeline"><div class="timeline-mark"></div><div class="timeline-content"><span class="timeline-date">CURRENT</span><h3>University of Vavuniya</h3><p>Bachelor of Information and Communication Technology (Honours) — BICT (Hons).</p><span class="timeline-status">Currently studying</span></div></div>
+
+      <div class="section-heading">
+        <h2>My learning <span>journey.</span></h2>
+        <p>Current academic studies.</p>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-mark"></div>
+
+        <div class="timeline-content">
+          <span class="timeline-date">CURRENT</span>
+          <h3>University of Vavuniya</h3>
+
+          <p>
+            Bachelor of Information and Communication
+            Technology (Honours) — BICT (Hons).
+          </p>
+
+          <span class="timeline-status">Currently studying</span>
+        </div>
+
+      </div>
+
     </section>
 
+    <!-- CONTACT SECTION -->
     <section class="section contact-section" id="contact">
+
       <div class="section-label">05 / CONTACT</div>
-      <div class="contact-panel"><div><p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p><h2>Let's create something <span>meaningful.</span></h2><p class="contact-copy">I'm happy to connect, learn, and explore new opportunities.</p></div><a class="button primary" href="mailto:suvethan85@gmail.com">Send me an email <span>↗</span></a></div>
-      <div class="social-row"><span>© <span id="year"></span> Arumugan Suvethan</span><div><a href="mailto:suvethan85@gmail.com">Email ↗</a></div><a href="#home">BACK TO TOP ↑</a>
-<div class="social-row">
-    <span>© <span id="year"></span> Arumugan Suvethan</span>
 
-    <div class="social-links">
-        <a href="mailto:suvethan85@gmail.com">Email ↗</a>
+      <div class="contact-panel">
 
-        <a href="https://www.linkedin.com/in/suvethan-arumugan-56466528a/"
-           target="_blank"
-           rel="noopener noreferrer">LinkedIn ↗</a>
+        <div>
+          <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
 
-        <a href="https://github.com/1443222"
-           target="_blank"
-           rel="noopener noreferrer">GitHub ↗</a>
-    </div>
+          <h2>
+            Let's create something <span>meaningful.</span>
+          </h2>
 
-    <a href="#home">BACK TO TOP ↑</a>
-</div>
-</div>
+          <p class="contact-copy">
+            I'm happy to connect, learn, and explore
+            new opportunities.
+          </p>
+        </div>
+
+        <a class="button primary" href="mailto:suvethan85@gmail.com">
+          Send me an email <span>↗</span>
+        </a>
+
+      </div>
+
+      <!-- SOCIAL LINKS AND FOOTER -->
+      <div class="social-row">
+
+        <span>
+          © <span id="year"></span> Arumugan Suvethan
+        </span>
+
+        <div class="social-links">
+
+          <a href="mailto:suvethan85@gmail.com">
+            Email ↗
+          </a>
+
+          <a href="https://www.linkedin.com/in/suvethan-arumugan"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+          <a href="https://github.com/1443222"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub ↗
+          </a>
+
+        </div>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
+      </div>
+
     </section>
+
   </main>
+
   <script src="script.js"></script>
+
 </body>
 </html>
