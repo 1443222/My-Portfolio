@@ -1,27 +1,25 @@
-ARUMUGAN SUVETHAN — UPDATED PERSONAL PORTFOLIO
+ARUMUGAN SUVETHAN - PROFESSIONAL PORTFOLIO (TICT2252 Assignment)
 
 CONTENTS
-- index.html: portfolio webpage
+- index.html: portfolio webpage (sections: Home, About Me, Skills, Projects,
+  Experience & Activities, Education, CV, Contact & Links)
 - style.css: visual design and responsive layout
 - script.js: mobile navigation and scroll reveal effects
 - assets/profile.png: profile photograph
+- assets/Arumugan_Suvethan_CV.pdf: placeholder CV - replace with your real CV
+- .github/workflows/deploy.yml: GitHub Pages deployment workflow
 
 HOW TO VIEW
-1. Extract this ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html to open it in a web browser.
-4. Keep the assets folder, CSS and JavaScript file beside index.html.
+1. Open index.html in a web browser, or from this folder run:
+   python -m http.server 8000
+   and visit http://localhost:8000
+2. Keep the assets folder, style.css and script.js beside index.html.
 
-INCLUDED SECTIONS & FEATURES
-- Dark modern design with glowing background accents
-- Responsive mobile navigation
-- Hero section with your profile photograph and animated profile card
-- About section
-- Technical skills and people skills
-- Projects section marked Coming Soon (no sample projects have been invented)
-- Education timeline
-- Contact section with your email address
-- Scroll reveal animations
+IMPORTANT BEFORE SUBMISSION
+Search for "TODO:" in index.html and replace every placeholder with real
+content: 3 projects (problem, contribution, tools, screenshots, links),
+Experience & Activities, career objective, interests, relevant coursework,
+academic highlights, and your real CV PDF. Do not publish invented details.
 
 PERSONAL DETAILS
 Name: Arumugan Suvethan
@@ -30,4 +28,4 @@ University: University of Vavuniya
 Email: suvethan85@gmail.com
 Skills: HTML, CSS, Python, C, C++, C#, Java, Figma, teamwork, communication
 
-You can edit index.html to add projects, study dates, GitHub or LinkedIn links later.
+Repository: https://github.com/1443222/My-Portfolio
