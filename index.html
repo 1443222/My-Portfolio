@@ -1,15 +1,8 @@
 <!DOCTYPE html>
 <!--
-  CONTENT CHECKLIST (TICT2252 Professional Portfolio Assignment)
-  Search for "TODO:" in this file and replace every placeholder with your real details.
-  Do NOT publish invented projects, experience, or personal information.
-  Required before submission:
-    1. Three projects: problem, your contribution, tools, screenshot, link (if available)
-    2. Experience & Activities: internships / volunteering / leadership / competitions / achievements
-    3. CV: replace assets/Arumugan_Suvethan_CV.pdf with your updated professional CV
-    4. Education: relevant coursework and academic highlights
-    5. About Me: confirm career objective and interests
-    6. Verify email, LinkedIn and GitHub links
+  TICT2252 Professional Portfolio Assignment - Content Checklist
+  Search for "TODO:" and replace every remaining placeholder with your real details.
+  Do NOT publish invented facts, images or personal information.
 -->
 <html lang="en">
 <head>
@@ -23,26 +16,33 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- Snow Animation -->
   <script>
-const snowContainer = document.createElement("div");
+    const snowContainer = document.createElement("div");
 
-for (let i = 0; i < 45; i++) {
-    const snow = document.createElement("span");
-    snow.className = "snowflake";
-    snow.innerHTML = "❄";
+    for (let i = 0; i < 45; i++) {
+      const snow = document.createElement("span");
+      snow.className = "snowflake";
+      snow.innerHTML = "❄";
 
-    snow.style.left = Math.random() * 100 + "vw";
-    snow.style.fontSize = (Math.random() * 12 + 8) + "px";
-    snow.style.animationDuration = (Math.random() * 8 + 5) + "s";
-    snow.style.animationDelay = Math.random() * 8 + "s";
+      snow.style.left = Math.random() * 100 + "vw";
+      snow.style.fontSize = (Math.random() * 12 + 8) + "px";
+      snow.style.animationDuration = (Math.random() * 8 + 5) + "s";
+      snow.style.animationDelay = Math.random() * 8 + "s";
 
-    snowContainer.appendChild(snow);
-}
+      snowContainer.appendChild(snow);
+    }
 
-document.body.appendChild(snowContainer);
+    document.body.appendChild(snowContainer);
   </script>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
+
+  <!-- Navigation -->
   <header class="site-header">
     <a class="logo" href="#home" aria-label="Go to home">AS<span>.</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
@@ -59,64 +59,113 @@ document.body.appendChild(snowContainer);
   </header>
 
   <main>
-    <!-- 01 / HOME -->
+
+    <!-- HOME SECTION -->
     <section class="hero section" id="home">
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING &amp; OPPORTUNITIES</div>
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          OPEN TO LEARNING &amp; OPPORTUNITIES
+        </div>
         <p class="hello">Hello, I'm</p>
         <h1>Arumugan Suvethan<span>.</span></h1>
         <h2>BICT (Hons) Student <span class="muted">|</span> Aspiring Technology Professional</h2>
-        <p class="hero-text">I'm an undergraduate at the University of Vavuniya, pursuing a Bachelor of Information and Communication Technology (Honours). I'm developing my skills in programming, web technologies and digital design through my studies and continued practice.</p>
+        <p class="hero-text">
+          I'm an undergraduate at the University of Vavuniya,
+          pursuing a Bachelor of Information and Communication
+          Technology (Honours). I'm developing my skills in
+          programming, web technologies and digital design
+          through my studies and continued practice.
+        </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
           <a class="button secondary" href="#contact">Contact me</a>
         </div>
-        <div class="hero-meta"><span>📍 Sri Lanka</span><span class="meta-line"></span><span>University undergraduate</span></div>
+        <div class="hero-meta">
+          <span>📍 Sri Lanka</span>
+          <span class="meta-line"></span>
+          <span>University undergraduate</span>
+        </div>
       </div>
+
       <div class="hero-art reveal">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
         <div class="profile-card">
-          <div class="card-top"><span>PERSONAL PROFILE</span><span class="three-dots">•••</span></div>
-          <div class="avatar-placeholder avatar-photo"><img src="assets/profile.png" alt="Portrait of Arumugan Suvethan"></div>
-          <h3>Arumugan Suvethan</h3><p>Curious mind. Creative builder.</p>
+          <div class="card-top">
+            <span>PERSONAL PROFILE</span>
+            <span class="three-dots">•••</span>
+          </div>
+          <div class="avatar-placeholder avatar-photo">
+            <img src="assets/profile.png" alt="Portrait of Arumugan Suvethan">
+          </div>
+          <h3>Arumugan Suvethan</h3>
+          <p>Curious mind. Creative builder.</p>
           <div class="card-divider"></div>
-          <div class="mini-stats"><div><strong>08</strong><small>Tech skills</small></div><div><strong>∞</strong><small>Learning</small></div><div><strong>02</strong><small>People skills</small></div></div>
-          <div class="floating-chip chip-code">&lt;/&gt; Code</div><div class="floating-chip chip-idea">✧ Ideas</div>
+          <div class="mini-stats">
+            <div><strong>08</strong><small>Tech skills</small></div>
+            <div><strong>∞</strong><small>Learning</small></div>
+            <div><strong>02</strong><small>People skills</small></div>
+          </div>
+          <div class="floating-chip chip-code">&lt;/&gt; Code</div>
+          <div class="floating-chip chip-idea">✧ Ideas</div>
         </div>
       </div>
       <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <!-- 02 / ABOUT ME: professional summary, interests, career objective -->
+    <!-- ABOUT SECTION -->
     <section class="section content-section" id="about">
       <div class="section-label">01 / ABOUT ME</div>
-      <div class="section-heading"><h2>A little about <span>me.</span></h2><p>Summary, interests &amp; career objective</p></div>
+      <div class="section-heading">
+        <h2>A little about <span>me.</span></h2>
+        <p>Summary, interests &amp; career objective</p>
+      </div>
       <div class="about-grid">
-        <div class="about-lead"><span class="quote-mark">“</span><p>I believe every great developer starts with curiosity and a willingness to keep learning.</p></div>
+        <div class="about-lead">
+          <span class="quote-mark">“</span>
+          <p>I believe every great developer starts with curiosity and a willingness to keep learning.</p>
+        </div>
         <div class="about-copy">
-          <p>I'm Arumugan Suvethan, a BICT (Hons) undergraduate at the University of Vavuniya. I enjoy exploring programming languages, web development and interface design.</p>
-          <p>This portfolio is a snapshot of my learning journey. I'll update it as I complete academic work, personal experiments and new projects.</p>
+          <p>
+            I'm Arumugan Suvethan, a BICT (Hons) undergraduate
+            at the University of Vavuniya. I enjoy exploring
+            programming languages, web development and
+            interface design.
+          </p>
+          <p>
+            This portfolio is a snapshot of my learning journey.
+            I'll update it as I complete academic work,
+            personal experiments and new projects.
+          </p>
           <div class="info-block">
             <h3>Professional Summary</h3>
-            <p>Undergraduate in Information and Communication Technology with hands-on familiarity in HTML, CSS, Python, C, C++, C#, Java and Figma, plus teamwork and communication skills. Seeking practical experience to apply and grow these skills in a professional setting.</p>
+            <p>Undergraduate in Information and Communication Technology with experience in C# / SQL Server desktop development, frontend web development (HTML, CSS, JavaScript) and collaborative hackathon work as a frontend developer. Familiar with Python, C, C++, Java and Figma, with teamwork and communication skills.</p>
           </div>
           <div class="info-block">
             <h3>Career Objective</h3>
-            <p><!-- TODO: Replace with your own career objective (target role, field, and short-term goal). -->TODO: Add your career objective — e.g. the role or field you are aiming for and what you hope to achieve.</p>
+            <p><!-- TODO: Replace with your own career objective (target role, field and short-term goal). -->TODO: Add your career objective — the role or field you are aiming for and what you hope to achieve.</p>
           </div>
           <div class="info-block">
             <h3>Interests</h3>
-            <p><!-- TODO: Replace with your genuine interests related to technology and career growth. -->TODO: Add your interests (e.g. web development, UI/UX design, programming, problem solving).</p>
+            <p><!-- TODO: Replace with your genuine interests. -->TODO: Add your interests (e.g. web development, UI/UX design, programming, problem solving).</p>
           </div>
-          <div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Creative thinking</span></div>
+          <div class="about-tags">
+            <span>Problem solving</span>
+            <span>Continuous learning</span>
+            <span>Creative thinking</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 03 / SKILLS: technical and soft skills -->
+    <!-- SKILLS SECTION -->
     <section class="section content-section" id="skills">
       <div class="section-label">02 / SKILLS</div>
-      <div class="section-heading"><h2>Tools I'm <span>exploring.</span></h2><p>Technical knowledge and people skills.</p></div>
+      <div class="section-heading">
+        <h2>Tools I'm <span>exploring.</span></h2>
+        <p>Technical knowledge and people skills.</p>
+      </div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-icon">⌁</div><h3>HTML</h3><p>Web page structure</p><span class="skill-level">TECHNICAL SKILL</span></article>
         <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Web styling and layouts</p><span class="skill-level">TECHNICAL SKILL</span></article>
@@ -129,78 +178,96 @@ document.body.appendChild(snowContainer);
       </div>
       <p class="small-note">Skill levels are not displayed because proficiency levels have not been provided.</p>
       <h3 class="subheading">People / Soft Skills</h3>
-      <div class="about-tags"><span>Teamwork</span><span>Communication</span></div>
+      <div class="about-tags">
+        <span>Teamwork</span>
+        <span>Communication</span>
+      </div>
     </section>
 
-    <!-- 04 / PROJECTS: at least 3, each with problem, contribution, tools, screenshot, links -->
+    <!-- PROJECTS SECTION -->
     <section class="section content-section" id="projects">
       <div class="section-label">03 / PROJECTS</div>
-      <div class="section-heading"><h2>Projects &amp; <span>experiments.</span></h2><p>Problem, contribution, tools &amp; outcomes</p></div>
-      <p class="section-intro"><!-- TODO: Remove this note once you have filled in all three real projects. -->The three cards below are templates. Replace each <strong>TODO</strong> with a real project you completed, including a screenshot (add image files to <code>assets/</code>) and a link if one is available. Assignment requirement: at least three projects.</p>
+      <div class="section-heading">
+        <h2>Projects &amp; <span>experiments.</span></h2>
+        <p>Things I've designed, developed and learned.</p>
+      </div>
+      <p class="section-intro"><!-- TODO: Remove once all project details, screenshots and links are complete. -->Add a screenshot for each project (save images in <code>assets/</code> and replace each visual placeholder with an <code>&lt;img&gt;</code> tag), and complete any remaining <strong>TODO</strong> fields for problem, contribution and tools.</p>
       <div class="projects-grid">
 
+        <!-- PROJECT 1 -->
         <article class="project-card project-featured">
           <div class="project-visual visual-one">
-            <div class="visual-window"><i></i><i></i><i></i><b>PROJECT 01 SCREENSHOT</b><span>assets/project-1.png</span></div>
-            <!-- TODO: Replace the placeholder visual above with <img src="assets/project-1.png" alt="Screenshot of Project 1"> -->
+            <span class="visual-code">&lt;C# /&gt;</span>
+            <div class="visual-window"><i></i><i></i><i></i><b>STUDENT MANAGEMENT</b><span>01</span></div>
+            <!-- TODO: Add screenshot: <img src="assets/project-student-management.png" alt="Student Management System screenshot"> -->
           </div>
           <div class="project-info">
-            <span class="project-type">PROJECT 01 · TODO: REPLACE</span>
-            <h3><!-- TODO: Project 1 title -->TODO: Your first project title</h3>
+            <span class="project-type">INDIVIDUAL PROJECT</span>
+            <h3>Student Management System</h3>
+            <p>An individual desktop application developed using C# Windows Forms and SQL Server. The application uses form-based data entry and displays stored records in a DataGridView.</p>
             <dl class="project-details">
-              <dt>Problem</dt><dd>TODO: What problem or need did this project address?</dd>
-              <dt>My contribution</dt><dd>TODO: What did you personally design, build or test?</dd>
-              <dt>Tools &amp; technologies</dt><dd>TODO: List tools, languages and frameworks used.</dd>
+              <dt>Problem</dt><dd><!-- TODO: Describe the problem this system solves. -->TODO: Describe the problem (e.g. what manual task or record-keeping difficulty it addresses).</dd>
+              <dt>My contribution</dt><dd>Individual project — designed and developed the application, including form-based data entry and DataGridView record display. <!-- TODO: Add any further specifics. --></dd>
+              <dt>Tools &amp; technologies</dt><dd>C#, Windows Forms, SQL Server</dd>
             </dl>
-            <div class="project-tags"><span>TODO: Tool</span><span>TODO: Tool</span></div>
-            <div class="project-links"><!-- TODO: Add real link(s), or remove the link if none exists. --><a href="#" aria-disabled="true">Project link ↗ (TODO)</a></div>
+            <div class="project-tags"><span>C#</span><span>Windows Forms</span><span>SQL Server</span></div>
+            <div class="project-links"><!-- TODO: Add a repository or demo link if available, otherwise remove this line. --></div>
           </div>
         </article>
 
+        <!-- PROJECT 2 -->
         <article class="project-card">
           <div class="project-visual visual-two">
-            <span class="visual-symbol">02</span><span class="visual-caption">PROJECT 02 SCREENSHOT</span>
-            <!-- TODO: Replace with <img src="assets/project-2.png" alt="Screenshot of Project 2"> -->
+            <span class="visual-code">&lt;AI POS /&gt;</span>
+            <div class="visual-window"><i></i><i></i><i></i><b>VOICE FIRST POS</b><span>02</span></div>
+            <!-- TODO: Add screenshot: <img src="assets/project-voice-pos.png" alt="Tamil Voice-First AI POS screenshot"> -->
           </div>
           <div class="project-info">
-            <span class="project-type">PROJECT 02 · TODO: REPLACE</span>
-            <h3><!-- TODO: Project 2 title -->TODO: Your second project title</h3>
+            <span class="project-type">HACKATHON GROUP PROJECT</span>
+            <h3>Tamil Voice-First AI POS</h3>
+            <p>A collaborative hackathon project developed by team Kryptonians_404, focused on a Tamil voice-first point-of-sale and inventory system.</p>
             <dl class="project-details">
-              <dt>Problem</dt><dd>TODO: What problem or need did this project address?</dd>
-              <dt>My contribution</dt><dd>TODO: What did you personally design, build or test?</dd>
-              <dt>Tools &amp; technologies</dt><dd>TODO: List tools, languages and frameworks used.</dd>
+              <dt>Problem</dt><dd><!-- TODO: Describe the problem the POS system addresses. -->TODO: Describe the problem (e.g. the need for accessible Tamil voice-based billing/inventory for small businesses).</dd>
+              <dt>My contribution</dt><dd>Frontend Developer in team Kryptonians_404. <!-- TODO: Add details of the screens or features you built. --></dd>
+              <dt>Tools &amp; technologies</dt><dd><!-- TODO: Add the tools/frameworks used by the team. -->TODO: List the frontend and other tools used.</dd>
             </dl>
-            <div class="project-tags"><span>TODO: Tool</span><span>TODO: Tool</span></div>
-            <div class="project-links"><!-- TODO: Add real link(s), or remove the link if none exists. --><a href="#" aria-disabled="true">Project link ↗ (TODO)</a></div>
+            <div class="project-tags"><span>Frontend Development</span><span>Teamwork</span><span>AI POS</span></div>
+            <div class="project-links"><a href="https://github.com/AccroNex/Kryptonians_404" target="_blank" rel="noopener noreferrer">View GitHub Project ↗</a></div>
           </div>
         </article>
 
+        <!-- PROJECT 3 -->
         <article class="project-card">
           <div class="project-visual visual-three">
-            <span class="visual-symbol">03</span><span class="visual-caption">PROJECT 03 SCREENSHOT</span>
-            <!-- TODO: Replace with <img src="assets/project-3.png" alt="Screenshot of Project 3"> -->
+            <span class="visual-code">&lt;Web Cart /&gt;</span>
+            <div class="visual-window"><i></i><i></i><i></i><b>SHOPPING CART</b><span>03</span></div>
+            <!-- TODO: Add screenshot: <img src="assets/project-shopping-cart.png" alt="Front-End Web Shopping Cart screenshot"> -->
           </div>
           <div class="project-info">
-            <span class="project-type">PROJECT 03 · TODO: REPLACE</span>
-            <h3><!-- TODO: Project 3 title -->TODO: Your third project title</h3>
+            <span class="project-type">FRONTEND PROJECT</span>
+            <h3>Front-End Web Shopping Cart</h3>
+            <p>A frontend shopping cart website developed using HTML, CSS and JavaScript, with product listings, add-to-cart functionality, quantity updates and total-price calculation.</p>
             <dl class="project-details">
-              <dt>Problem</dt><dd>TODO: What problem or need did this project address?</dd>
-              <dt>My contribution</dt><dd>TODO: What did you personally design, build or test?</dd>
-              <dt>Tools &amp; technologies</dt><dd>TODO: List tools, languages and frameworks used.</dd>
+              <dt>Problem</dt><dd><!-- TODO: Describe the problem this project addresses. -->TODO: Describe the problem (e.g. practising interactive client-side cart behaviour without a backend).</dd>
+              <dt>My contribution</dt><dd>Built the interface and client-side cart functionality (product listings, add-to-cart, quantity updates and total-price calculation). <!-- TODO: Add any further specifics. --></dd>
+              <dt>Tools &amp; technologies</dt><dd>HTML, CSS, JavaScript</dd>
             </dl>
-            <div class="project-tags"><span>TODO: Tool</span><span>TODO: Tool</span></div>
-            <div class="project-links"><!-- TODO: Add real link(s), or remove the link if none exists. --><a href="#" aria-disabled="true">Project link ↗ (TODO)</a></div>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links"><!-- TODO: Add a repository or demo link if available, otherwise remove this line. --></div>
           </div>
         </article>
 
       </div>
     </section>
 
-    <!-- 05 / EXPERIENCE & ACTIVITIES -->
+    <!-- EXPERIENCE & ACTIVITIES SECTION -->
     <section class="section content-section" id="experience">
       <div class="section-label">04 / EXPERIENCE &amp; ACTIVITIES</div>
-      <div class="section-heading"><h2>Experience &amp; <span>activities.</span></h2><p>Internships, leadership, volunteering &amp; achievements</p></div>
-      <p class="section-intro"><!-- TODO: Remove once filled in. -->Replace the entries below with real internships, volunteering, leadership roles, competitions or achievements. Delete any entries that do not apply to you.</p>
+      <div class="section-heading">
+        <h2>Experience &amp; <span>activities.</span></h2>
+        <p>Internships, leadership, volunteering &amp; achievements</p>
+      </div>
+      <p class="section-intro"><!-- TODO: Remove once filled in. -->Add your real internships, volunteering, leadership roles, competitions or achievements below. The hackathon participation with team Kryptonians_404 could be listed here too. Delete any entries that do not apply.</p>
       <div class="activity-list">
         <article class="activity-card">
           <span class="activity-date">TODO: DATE / PERIOD</span>
@@ -217,11 +284,22 @@ document.body.appendChild(snowContainer);
       </div>
     </section>
 
-    <!-- 06 / EDUCATION: degree, institution, coursework, academic highlights -->
+    <!-- EDUCATION SECTION -->
     <section class="section content-section" id="education">
       <div class="section-label">05 / EDUCATION</div>
-      <div class="section-heading"><h2>My learning <span>journey.</span></h2><p>Degree, coursework &amp; highlights</p></div>
-      <div class="timeline"><div class="timeline-mark"></div><div class="timeline-content"><span class="timeline-date">CURRENT</span><h3>University of Vavuniya</h3><p>Bachelor of Information and Communication Technology (Honours) — BICT (Hons).</p><span class="timeline-status">Currently studying</span></div></div>
+      <div class="section-heading">
+        <h2>My learning <span>journey.</span></h2>
+        <p>Degree, coursework &amp; highlights</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-mark"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">CURRENT</span>
+          <h3>University of Vavuniya</h3>
+          <p>Bachelor of Information and Communication Technology (Honours) — BICT (Hons).</p>
+          <span class="timeline-status">Currently studying</span>
+        </div>
+      </div>
       <div class="edu-details">
         <div class="info-block">
           <h3>Relevant Coursework</h3>
@@ -229,19 +307,22 @@ document.body.appendChild(snowContainer);
         </div>
         <div class="info-block">
           <h3>Academic Highlights</h3>
-          <p><!-- TODO: Add GPA/class, academic awards, notable grades or projects if you wish to share them. -->TODO: Add academic highlights (e.g. honours, awards, notable academic achievements).</p>
+          <p><!-- TODO: Add academic awards, notable grades or achievements if you wish to share them. -->TODO: Add academic highlights (e.g. awards, notable achievements).</p>
         </div>
       </div>
     </section>
 
-    <!-- 07 / CV -->
+    <!-- CV SECTION -->
     <section class="section content-section" id="cv">
       <div class="section-label">06 / CV</div>
-      <div class="section-heading"><h2>Curriculum <span>Vitae.</span></h2><p>View or download my CV</p></div>
+      <div class="section-heading">
+        <h2>Curriculum <span>Vitae.</span></h2>
+        <p>View or download my CV</p>
+      </div>
       <div class="cv-panel">
         <div>
           <h3>Arumugan Suvethan — Professional CV</h3>
-          <p>PDF format · <!-- TODO: Update the file name/date and replace assets/Arumugan_Suvethan_CV.pdf with your real CV. -->TODO: Replace the placeholder PDF in <code>assets/Arumugan_Suvethan_CV.pdf</code> with your updated CV before publishing.</p>
+          <p>PDF format · <!-- TODO: Replace the placeholder PDF with your real, updated CV. -->TODO: Replace <code>assets/Arumugan_Suvethan_CV.pdf</code> with your updated professional CV before publishing.</p>
         </div>
         <div class="cv-actions">
           <a class="button primary" href="assets/Arumugan_Suvethan_CV.pdf" target="_blank" rel="noopener noreferrer">View CV <span>↗</span></a>
@@ -250,21 +331,33 @@ document.body.appendChild(snowContainer);
       </div>
     </section>
 
-    <!-- 08 / CONTACT & LINKS -->
+    <!-- CONTACT SECTION -->
     <section class="section contact-section" id="contact">
       <div class="section-label">07 / CONTACT &amp; LINKS</div>
-      <div class="contact-panel"><div><p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p><h2>Let's create something <span>meaningful.</span></h2><p class="contact-copy">I'm happy to connect, learn, and explore new opportunities.</p></div><a class="button primary" href="mailto:suvethan85@gmail.com">Send me an email <span>↗</span></a></div>
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
+          <h2>Let's create something <span>meaningful.</span></h2>
+          <p class="contact-copy">I'm happy to connect, learn, and explore new opportunities.</p>
+        </div>
+        <a class="button primary" href="mailto:suvethan85@gmail.com">Send me an email <span>↗</span></a>
+      </div>
+
+      <!-- SOCIAL LINKS AND FOOTER -->
       <div class="social-row">
         <span>© <span id="year"></span> Arumugan Suvethan</span>
         <div class="social-links">
           <a href="mailto:suvethan85@gmail.com">Email ↗</a>
-          <a href="https://www.linkedin.com/in/suvethan-arumugan-56466528a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://www.linkedin.com/in/suvethan-arumugan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/1443222" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
         <a href="#home">BACK TO TOP ↑</a>
       </div>
     </section>
+
   </main>
+
   <script src="script.js"></script>
+
 </body>
 </html>
